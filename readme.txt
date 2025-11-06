@@ -113,6 +113,6 @@ Developed using:
  - Tavily API
 
 Author:
-   Bharathwaj (Jayandhan Senthil Murugan)
+   Jayandhan Senthil Murugan
    Illinois Institute of Technology, Chicago
 ===========================================================
